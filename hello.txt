@@ -1,1 +1,8 @@
 Hello Git!
+Learning Git Branching echo Working on feature-update branch echo My first branch modification
+Learning Git Branching
+Working on feature-update branch
+My first branch modification
+Learning Git Branching
+Working on feature-update branch
+My first branch modification
